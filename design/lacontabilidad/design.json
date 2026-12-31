@@ -1,0 +1,34 @@
+{
+  "title": "lacontabilidad · Panel financiero",
+  "brief": "Tres perspectivas del cierre de junio de Estudio Jacarandá SRL: liquidez, seguimiento de facturas y rentabilidad.",
+  "artboards": [
+    {
+      "file": "01-caja.html",
+      "title": "Posición de caja",
+      "tradeoff": "Prioriza la liquidez y los saldos bancarios; no identifica a cada deudor.",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "02-cobranzas.html",
+      "title": "Cobranzas",
+      "tradeoff": "Ordena el seguimiento por vencimiento; deja fuera la evolución de la caja.",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "03-resultados.html",
+      "title": "Resultados",
+      "tradeoff": "Compara la rentabilidad y explica los gastos; resume la liquidez en un detalle desplegable.",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "04-resumen.html",
+      "title": "Resumen de junio",
+      "tradeoff": "Reúne ganancia, caja y deuda vencida al inicio; en móvil hay que desplazarse para consultar cada factura.",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}
