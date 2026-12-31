@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es-AR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobranzas · lacontabilidad</title>
+<style>
+:root {
+  --bg: #060407;
+  --fg: #F6EFF3;
+  --muted: #A78E9B;
+  --petal: #F095C8;
+  --raised: #2A1523;
+  --warning: #F2B86D;
+  --success: #B4E7C7;
+  --info: #A9C7EE;
+  --error: #FF718F;
+  --tint: color-mix(in srgb, var(--fg) 40%, var(--petal));
+  --window: color-mix(in srgb, var(--bg) 97%, var(--fg));
+  --panel: color-mix(in srgb, var(--bg) 95.5%, var(--tint));
+  --surface: color-mix(in srgb, var(--bg) 91%, var(--tint));
+  --hover: color-mix(in srgb, var(--bg) 85%, var(--tint));
+  --well: color-mix(in srgb, var(--bg) 98%, var(--tint));
+  --edge: color-mix(in srgb, var(--fg) 14%, transparent);
+  --line: color-mix(in srgb, var(--fg) 40%, var(--surface));
+  --ui: system-ui, sans-serif;
+  --mono: ui-monospace, monospace;
+  --group-size: 0.625rem;
+  --meta-size: 0.65625rem;
+  --tab-size: 0.78125rem;
+  --body-size: 0.875rem;
+  --title-size: 1rem;
+  --gutter: 0.375rem;
+  --gap: 0.5rem;
+  --inset: 0.75rem;
+  --section: 1rem;
+  --small-radius: 0.375rem;
+  --row-radius: 0.5rem;
+  --panel-radius: 0.75rem;
+  --panel-shadow: none;
+  --col: 46rem;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--bg);color:var(--fg);font:var(--body-size)/1.5 var(--ui);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main {max-width:calc(var(--col) * 1.65);margin:auto;padding:var(--section);display:grid;gap:var(--section)}
+header,.row,.brand,summary {display:flex;align-items:center;gap:var(--gap);flex-wrap:wrap}
+header,.row {justify-content:space-between}
+header {padding-block:var(--inset) var(--section);border-bottom:1px solid var(--edge)}
+.brand,h2 {font-size:var(--title-size);font-weight:700}
+.brand svg {width:2rem;height:2rem;color:var(--petal)}
+h1,h2,p,figure {margin:0}
+h1 {font-size:calc(2 * var(--title-size));line-height:1.2}
+strong {font-size:calc(1.5 * var(--title-size));line-height:1.3}
+.hero {font-size:clamp(calc(1.5 * var(--title-size)),5vw,calc(3 * var(--title-size)));line-height:1.2;font-weight:700}
+small,.label {font-size:var(--tab-size);color:var(--muted)}
+.label {text-transform:uppercase;font-weight:600}
+b {font-family:var(--mono)}
+.good {color:var(--success)}
+.warn {color:var(--warning)}
+.accent {color:var(--petal)}
+.info {color:var(--info)}
+.grid,.stack {display:grid;gap:var(--section);align-content:start}
+.grid>* ,main>* {min-width:0}
+.card,summary {padding:var(--inset);border:1px solid var(--edge);border-radius:var(--row-radius);background:var(--surface);min-height:44px}
+.panel {padding:var(--section);border-radius:var(--panel-radius);background:var(--panel);border:1px solid var(--edge)}
+summary {cursor:pointer;list-style:none}
+summary::-webkit-details-marker {display:none}
+summary::after {content:"";width:var(--gap);height:var(--gap);border:solid var(--petal);border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline:var(--gutter)}
+summary:hover {background:var(--hover)}
+summary:focus-visible {outline:2px solid var(--info);outline-offset:2px}
+details[open]>summary {border-color:var(--petal)}
+details[open]>summary::after {transform:rotate(225deg)}
+details>p {padding:var(--inset);background:var(--well)}
+summary span:first-child {flex:1}
+.list {display:grid;gap:var(--gap)}
+.track {height:var(--gap);background:var(--hover);border-radius:var(--small-radius);overflow:hidden}
+.track i {display:block;background:currentColor;height:100%}
+footer {color:var(--muted);font-size:var(--tab-size);padding-block:var(--gap)}
+.risk {background:var(--raised)}
+.risk .hero {font-size:clamp(calc(1.5 * var(--title-size)),4vw,calc(2 * var(--title-size)))}
+.queue {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto) auto}
+.queue small {display:block}
+.queue .date {grid-column:1;grid-row:2}
+.queue .state {grid-column:2;grid-row:2}
+.queue::after {grid-column:3;grid-row:1/3}
+.queue b,.state {text-align:right}
+@media(min-width:56rem){
+  .grid {grid-template-columns:1fr 2.3fr}
+  .queue {grid-template-columns:1.45fr .8fr 1.15fr 1.12fr auto}
+  .queue .date,.queue .state,.queue::after {grid-area:auto}
+  .state {text-align:left}
+}
+</style>
+<body>
+<main>
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><rect x="1" y="15" width="8" height="15" rx="3"/><rect x="12" y="8" width="8" height="22" rx="3"/><rect x="23" y="1" width="8" height="29" rx="3"/></svg>lacontabilidad</div>
+  <div class="row"><span>Estudio Jacarandá SRL</span><small>30 de junio de 2026 · ARS</small></div>
+</header>
+<div><h1>Cobranzas</h1><p>6 facturas pendientes por <b>$ 4.800.000</b></p></div>
+<div class="grid">
+<aside class="stack">
+  <section class="panel risk stack">
+    <h2 class="warn">3 facturas vencidas</h2>
+    <div class="hero">$ 2.400.000</div>
+    <div class="track warn"><i style="width:50%"></i></div>
+    <p>50 % del total por cobrar</p>
+  </section>
+  <section class="panel stack"><h2>Antigüedad de la deuda</h2>
+    <div class="list"><div class="row">Más de 30 días <b>$ 1.200.000</b></div><div class="track warn"><i style="width:50%"></i></div></div>
+    <div class="list"><div class="row">8 a 30 días <b>$ 800.000</b></div><div class="track warn"><i style="width:33.33%"></i></div></div>
+    <div class="list"><div class="row">1 a 7 días <b>$ 400.000</b></div><div class="track warn"><i style="width:16.67%"></i></div></div>
+    <p>Taller Dársena concentra la mitad del saldo vencido.</p>
+  </section>
+</aside>
+<section class="panel stack">
+  <div class="row"><h2>Seguimiento por cliente</h2><small>Por vencimiento ↑</small></div>
+  <div class="list">
+    <details open>
+      <summary class="queue"><span>Taller Dársena<small>Factura A-0001-00000041</small></span><span class="date">Vto. 18 may</span><span class="state warn">43 días de mora</span><b>$ 1.200.000</b></summary>
+      <p>Identidad de marca · El cliente solicitó una copia el 26 de junio. Confirmar recepción.</p>
+    </details>
+    <details>
+      <summary class="queue"><span>Casa Nativa<small>Factura A-0001-00000052</small></span><span class="date">Vto. 10 jun</span><span class="state warn">20 días de mora</span><b>$ 800.000</b></summary>
+      <p>Diseño editorial · Pago prometido para el 28 de junio. Verificar transferencia.</p>
+    </details>
+    <details>
+      <summary class="queue"><span>Papel Austral<small>Factura A-0001-00000057</small></span><span class="date">Vto. 25 jun</span><span class="state warn">5 días de mora</span><b>$ 400.000</b></summary>
+      <p>Ilustraciones · Recordatorio enviado el 29 de junio. Esperar respuesta hasta el 2 de julio.</p>
+    </details>
+    <h2>Por vencer · $ 2.400.000</h2>
+    <details>
+      <summary class="queue"><span>Luz del Este<small>Factura A-0001-00000061</small></span><span class="date">Vto. 03 jul</span><span class="state info">En 3 días</span><b>$ 950.000</b></summary>
+      <p>Sitio web · Primera cuota. Orden de compra aprobada.</p>
+    </details>
+    <details>
+      <summary class="queue"><span>Estudio Litoral<small>Factura A-0001-00000064</small></span><span class="date">Vto. 08 jul</span><span class="state info">En 8 días</span><b>$ 850.000</b></summary>
+      <p>Campaña digital · Entrega aceptada. Pago por transferencia.</p>
+    </details>
+    <details>
+      <summary class="queue"><span>Sur Textil<small>Factura A-0001-00000067</small></span><span class="date">Vto. 15 jul</span><span class="state info">En 15 días</span><b>$ 600.000</b></summary>
+      <p>Catálogo de invierno · Factura recibida el 29 de junio.</p>
+    </details>
+  </div>
+</section>
+</div>
+<footer>Datos de ejemplo · Importes en pesos argentinos</footer>
+</main>
+</body>
+</html>

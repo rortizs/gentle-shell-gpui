@@ -33,6 +33,7 @@ Choose by the primary job; add a secondary guide only for a concrete need. Use a
 
 1. Identify the user's task and observable success. Apply the selected checks to the actual brief.
 2. For an audit or after rendering new or changed work, follow `references/audit.md` before declaring completion. Do not launch another reviewer when acting as reviewer. Skip visual review for a hypothesis alone.
+3. For authorized design changes only, return confirmed findings to the designer and follow the bounded correction loop in `references/audit.md`. Audit-only requests end with the report.
 
 ## Output Contract
 

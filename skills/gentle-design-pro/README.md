@@ -20,6 +20,8 @@ The first request should select heuristics and Laws of UX; the second should sel
 
 To check selection without creating a design, ask the skill to name the guides only for a landing page, dashboard, animation and product hypothesis. Expect visual + type, visual + heuristics, microinteractions and Lean UX respectively. Ask about a confusing control mapping to exercise the optional everyday-things guide.
 
+For an authorized design change, expect the designer to address confirmed findings and request independent review with fresh evidence, up to two correction cycles. Expect fewer if there is nothing actionable or evidence is unavailable. An audit alone never changes a file.
+
 ## Local scope
 
 Pi discovers the skill through the user skills directory. Keep the linked worktree mounted. To remove it, unlink only your `~/.agents/skills/gentle-design-pro` symlink after checking its target, then reload. For a single session without a permanent link, run `gentle-shell --skill /absolute/path/to/skills/gentle-design-pro`.
